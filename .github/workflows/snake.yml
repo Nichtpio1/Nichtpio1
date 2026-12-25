@@ -1,0 +1,24 @@
+name: Snake
+on:
+  schedule: [{ cron: '17 4 * * *' }]
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # v3.5.0
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/snake.svg?color_snake=#b45cff&color_dots=#1e1840,#3a2a6b,#523884,#734a9c,#d58fb8
+      - name: Put it on its own branch
+        run: |
+          mkdir out; cd out; git init -q -b snake
+          git config user.name github-actions; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY"
+          git pull -q --depth 1 origin snake || true
+          cp ../dist/snake.svg .; git add -A
+          git diff --cached --quiet || { git commit -qm "The snake has eaten"; git push -q origin snake; }
