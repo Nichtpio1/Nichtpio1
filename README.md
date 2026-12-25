@@ -33,7 +33,7 @@ struct Nichtpino1: Developer {
 
 ### What I build
 
-| | | |
+| Project | What it does | Now |
 |:--|:--|:--|
 | **[Crystall](https://github.com/Nichtpio1/crystall-ios)** | Minecraft: Java Edition on iPhone and iPad | ![Downloads](https://img.shields.io/github/downloads/Nichtpio1/crystall-ios/total?style=flat-square&label=downloads&labelColor=1e1840&color=7a34c4) |
 | **[Crystall for Android](https://github.com/Nichtpio1/Crystall-android)** | The same for Android | ![Beta](https://img.shields.io/badge/status-first_beta-b45cff?style=flat-square&labelColor=1e1840) |
