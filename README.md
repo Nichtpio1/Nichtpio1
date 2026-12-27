@@ -37,7 +37,7 @@ struct Nichtpino1: Developer {
 
 | Project | What it does | Now&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |:--|:--|:--|
-| **[Crystall](https://github.com/Nichtpio1/crystall-ios)** | Minecraft: Java Edition on iPhone and iPad | ![Downloads](https://raw.githubusercontent.com/Nichtpio1/Nichtpio1/snake/downloads.svg) |
+| **[Crystall](https://github.com/Nichtpio1/crystall-ios)** | Minecraft: Java Edition on iPhone and iPad | ![Downloads](https://raw.githubusercontent.com/Nichtpio1/Nichtpio1/snake/ios-downloads.svg) |
 | **[Crystall Metal](https://github.com/Nichtpio1/crystall-metal)** | Draws Minecraft with Apple's Metal, with shader packs. Now open source | ![Open source](badges/open-source.svg) |
 | **[Crystall for Windows](https://github.com/Nichtpio1/crystall-ios/releases/tag/windows)** | A Minecraft launcher for the PC that also talks to your iPad: worlds, mods, streaming | ![New launcher](badges/new.svg) |
 | **[Crystall for Mac and Linux](https://nichtpio1.github.io/crystall-ios)** | Your iPad's worlds, mods and games on the computer | ![Beta](badges/in-beta.svg) |

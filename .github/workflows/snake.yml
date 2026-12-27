@@ -1,6 +1,6 @@
 name: Snake
 on:
-  schedule: [{ cron: '17 4 * * *' }]
+  schedule: [{ cron: '17 4,10,16,22 * * *' }]
   push: { branches: [main] }
   workflow_dispatch:
 permissions: { contents: write }
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
         with: { path: here }
       # The numbers of the day. If they cannot be had, those of yesterday stay
-      - run: for b in downloads stars; do python3 here/badges/make.py dist $b || true; done
+      - run: for b in ios-downloads stars; do python3 here/badges/make.py dist $b || true; done
       - name: Put it on its own branch
         run: |
           mkdir out; cd out; git init -q -b snake
