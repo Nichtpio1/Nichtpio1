@@ -3,9 +3,9 @@ import re, sys, urllib.request
 
 LOOK = "style=flat-square&labelColor=1e1840"
 FIXED = {
-    "launcher": f"badge/launcher-new-7a34c4?{LOOK}", "beta": f"badge/status-beta-7a34c4?{LOOK}", "open": f"badge/code-open-7a34c4?{LOOK}",
+    "new": f"badge/launcher-new-7a34c4?{LOOK}", "in-beta": f"badge/status-beta-7a34c4?{LOOK}", "open-source": f"badge/code-open-7a34c4?{LOOK}",
     "swift": "badge/Swift-1e1840?style=flat-square&logo=swift&logoColor=ff9f45", "objc": "badge/Objective--C-1e1840?style=flat-square&logo=apple&logoColor=white",
-    "cpp": "badge/C%2B%2B-1e1840?style=flat-square&logo=cplusplus&logoColor=8fb8ff", "java": "badge/Java-1e1840?style=flat-square&logo=openjdk&logoColor=white",
+    "cplusplus": f"badge/C%2B%2B-1e1840?style=flat-square&logo=cplusplus&logoColor=8fb8ff", "java": "badge/Java-1e1840?style=flat-square&logo=openjdk&logoColor=white",
     "csharp": "badge/C%23-1e1840?style=flat-square&logo=dotnet&logoColor=d79bff", "python": "badge/Python-1e1840?style=flat-square&logo=python&logoColor=ffcf6b",
     "actions": "badge/GitHub_Actions-1e1840?style=flat-square&logo=githubactions&logoColor=a9b7e0",
 }
